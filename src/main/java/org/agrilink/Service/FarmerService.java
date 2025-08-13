@@ -49,6 +49,9 @@ public class FarmerService {
             farmer.setPhone(farmerDTO.getPhone());
             farmer.setLocation(farmerDTO.getLocation());
             farmer.setEmail(farmerDTO.getEmail());
+            farmer.setFarmSize(farmerDTO.getFarmSize());    
+            farmer.setExperience(farmerDTO.getExperience());
+            farmer.setCropType(farmerDTO.getCropType());
             return farmerRepository.save(farmer);
         }
         throw new RuntimeException("Farmer not found with id: " + id);
